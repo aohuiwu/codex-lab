@@ -1,5 +1,6 @@
 const input = document.getElementById("todoInput");
 const addBtn = document.getElementById("addBtn");
+const clearBtn = document.getElementById("clearBtn");
 const todoList = document.getElementById("todoList");
 
 function addTodo() {
@@ -18,6 +19,10 @@ function addTodo() {
 }
 
 addBtn.addEventListener("click", addTodo);
+clearBtn.addEventListener("click", () => {
+  todoList.innerHTML = "";
+  input.focus();
+});
 
 input.addEventListener("keydown", (event) => {
   if (event.key === "Enter") {

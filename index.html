@@ -1,18 +1,19 @@
-<!doctype html>
-<html lang="en">
+﻿<!doctype html>
+<html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mini Todo</title>
+  <title>待办清单</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="container">
-    <h1>Mini Todo</h1>
+    <h1>待办清单</h1>
 
     <div class="input-row">
-      <input id="todoInput" type="text" placeholder="Enter a task">
-      <button id="addBtn">Add</button>
+      <input id="todoInput" type="text" placeholder="请输入待办事项">
+      <button id="addBtn">添加</button>
+      <button id="clearBtn" class="danger-outline">一键清空</button>
     </div>
 
     <ul id="todoList"></ul>
