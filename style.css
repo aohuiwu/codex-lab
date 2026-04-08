@@ -107,3 +107,17 @@ li {
   color: #7a8699;
   text-decoration: line-through;
 }
+
+.todo-delete-btn {
+  padding: 6px 10px;
+  font-size: 14px;
+  background: #fff;
+  color: #d93025;
+  border: 1px solid #d93025;
+  flex: 0 0 auto;
+}
+
+.todo-delete-btn:hover {
+  background: #fff2f2;
+  opacity: 1;
+}

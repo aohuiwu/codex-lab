@@ -21,11 +21,21 @@ function addTodo() {
   textSpan.className = "todo-text";
   textSpan.textContent = text;
 
+  const deleteBtn = document.createElement("button");
+  deleteBtn.type = "button";
+  deleteBtn.className = "todo-delete-btn";
+  deleteBtn.textContent = "删除";
+
   checkbox.addEventListener("change", () => {
     li.classList.toggle("completed", checkbox.checked);
   });
 
-  li.append(checkbox, textSpan);
+  deleteBtn.addEventListener("click", () => {
+    li.remove();
+    input.focus();
+  });
+
+  li.append(checkbox, textSpan, deleteBtn);
   todoList.appendChild(li);
 
   input.value = "";
