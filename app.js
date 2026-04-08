@@ -11,7 +11,21 @@ function addTodo() {
   }
 
   const li = document.createElement("li");
-  li.textContent = text;
+  li.className = "todo-item";
+
+  const checkbox = document.createElement("input");
+  checkbox.type = "checkbox";
+  checkbox.className = "todo-checkbox";
+
+  const textSpan = document.createElement("span");
+  textSpan.className = "todo-text";
+  textSpan.textContent = text;
+
+  checkbox.addEventListener("change", () => {
+    li.classList.toggle("completed", checkbox.checked);
+  });
+
+  li.append(checkbox, textSpan);
   todoList.appendChild(li);
 
   input.value = "";
